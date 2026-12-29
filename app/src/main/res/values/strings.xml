@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">100 Кімнат</string>
+    <string name="cd_open_atlas">Відкрити мапу кімнат</string>
+    <string name="cd_toggle_audio">Увімкнути або вимкнути звук</string>
+    <string name="cd_hint">Підказка</string>
+    <string name="cd_reset">Скинути рівень</string>
+    <string name="cd_undo">Скасувати крок</string>
+    <string name="cd_close">Закрити</string>
+    <string name="cd_back">Назад</string>
+    <string name="cd_skip">Наступна кімната</string>
+    <string name="cd_replay">Зіграти знову</string>
+    <string name="atlas_title">Мапа 100 кімнат</string>
+    <string name="atlas_subtitle">Пройдено: %1$d / 100</string>
+    <string name="atlas_jump_boss">Бос 100</string>
+    <string name="hint_label">Підказка</string>
+    <string name="reset_label">Скинути</string>
+    <string name="undo_label">Назад</string>
+    <string name="chapter_intro_btn">Зрозуміло</string>
+    <string name="room_1_whisper">Торкнись світла</string>
+    <string name="boss_name">Вартовий Тиші</string>
+    <string name="boss_phase_1">Печатка I · Світло</string>
+    <string name="boss_phase_2">Печатка II · Відлуння</string>
+    <string name="boss_phase_3">Печатка III · Промені</string>
+    <string name="boss_watch_echo">Слухай ритм...</string>
+    <string name="boss_repeat_echo">Повтори послідовність</string>
+    <string name="boss_defeated_title">Тиша відновлена</string>
+    <string name="boss_defeated_subtitle">Ти пройшов усі 100 кімнат і переміг Вартового Тиші.</string>
+    <string name="boss_retry_title">Щит розбито</string>
+    <string name="boss_retry_subtitle">Тиша на мить згустилася. Спробуй ще раз.</string>
+    <string name="boss_retry_btn">Спробувати ще раз</string>
+    <string name="victory_stat_moves">Падінь</string>
+    <string name="victory_stat_rooms">Кімнат</string>
+    <string name="victory_replay_boss">Зустріти боса знову</string>
+    <string name="victory_to_atlas">Усі 100 кімнат</string>
+    <string name="audio_on">Музика: увімкнено</string>
+    <string name="audio_off">Музика: тиша</string>
+</resources>

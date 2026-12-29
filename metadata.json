@@ -1,0 +1,6 @@
+{
+  "name": "100 Кімнат",
+  "description": "Мінімалістична гра-головоломка на 100 рівнів з новими механіками кожні 10 кімнат, розслаблюючою музикою та босом на 100 рівні.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
